@@ -5,7 +5,7 @@
 > **어린이집 알림장과 사진을, 내 노션에 영원히.**
 > 졸업할 때 사라지지 않게.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: RSAL-1.0](https://img.shields.io/badge/License-RSAL--1.0-red.svg)](LICENSE)
 [![Runs on GitHub Actions](https://img.shields.io/badge/runs%20on-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](#7단계-자동-실행-켜고-백업-시작하기)
 [![Notion](https://img.shields.io/badge/output-Notion-black?logo=notion)](#이렇게-백업됩니다-실제-결과-스크린샷)
 
@@ -1099,7 +1099,7 @@ https://www.kidsnote.com 로그인 화면에서 **아이디·비밀번호로 로
 - 데이터는 키즈노트 → GitHub 실행 서버(임시) → 내 노션으로만 흐릅니다 (외부 서버에 저장 X)
 - 공개되는 실행 기록에는 자녀 이름이 일부 가려져(`우*린`) 나옵니다
 - 사진의 위치 정보(GPS)는 노션 업로드 전 자동 제거
-- 코드는 MIT 라이선스 오픈소스로 [`tools/kidsnote_fetch/`](tools/kidsnote_fetch/)에서 직접 확인 가능
+- 코드는 소스 공개(RSAL-1.0)로 [`tools/kidsnote_fetch/`](tools/kidsnote_fetch/)에서 직접 확인 가능
 
 <a id="노션-한국어-ui랑-다른데요"></a>
 
@@ -1231,7 +1231,7 @@ Python 3.12 + GitHub Actions + Notion API + Ollama (llama3.1:8b CPU). 자세한 
 
 - 토스뱅크: **1000-1261-7813** (우*만) · *커피 한잔은 사랑입니다*
 
-후원과 기능은 별개입니다 — 모든 코드는 MIT 라이선스로 누구나 자유롭게 쓸 수 있습니다.
+후원과 기능은 별개입니다 — 모든 코드는 RSAL-1.0 라이선스로 누구나 비상업 목적으로 쓸 수 있습니다.
 
 <a id="담아보리"></a>
 
@@ -1248,4 +1248,12 @@ Python 3.12 + GitHub Actions + Notion API + Ollama (llama3.1:8b CPU). 자세한 
 
 # 📄 라이선스
 
-[MIT](LICENSE). 자유롭게 fork·수정·재배포 가능.
+[RSAL-1.0](LICENSE). 비상업 목적으로 fork·수정·재배포 가능 (서버 보호 로직 유지 필수).
+
+<!-- ai-policy:start -->
+## 🛡️ AI 사용 및 서버 보호 정책
+
+이 저장소의 코드는 **Kidsnote (키즈노트) and Notion** 서버에 부담을 주지 않도록 요청 간격·대기·쿨다운 같은 **서버 보호 로직**을 포함하고 있습니다.
+코드를 일부만 가져가거나 AI 도구로 재작성하더라도 이 로직을 제거·우회·단축하는 것은 허용되지 않습니다.
+AI 코딩 도구와 에이전트는 [AGENTS.md](AGENTS.md)의 규칙을 따라야 합니다. 재사용 조건은 [LICENSE](LICENSE)(RSAL-1.0: 비상업 사용, 서버 보호 로직 유지 의무, AI 학습 금지)를 확인하세요.
+<!-- ai-policy:end -->

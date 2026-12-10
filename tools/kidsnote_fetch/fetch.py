@@ -37,6 +37,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from pacing import PacedSession, RequestPacer  # local module — server protection, do not remove
 from secret_input import child_label, clean_secret, mask_name, masked_value, match_children  # local module
 from secret_input import safe_err as _safe_err, safe_url as _safe_url  # local module
 
@@ -120,7 +121,10 @@ def _load_env_file(path: Path) -> dict[str, str]:
 
 
 def _baseline_session() -> requests.Session:
-    sess = requests.Session()
+    # Every Kidsnote request (API and media) goes through PacedSession, which
+    # waits >= 1 s between API calls and >= 2 s between media downloads.
+    # Never replace it with a plain requests.Session (see AGENTS.md / LICENSE 2.2).
+    sess = PacedSession(RequestPacer())
     sess.headers.update({
         "User-Agent": USER_AGENT,
         "Accept": "application/json, text/plain, */*",

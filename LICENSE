@@ -1,16 +1,59 @@
-MIT License
+redchupa Source-Available License 1.0 (RSAL-1.0)
 
-Copyright (c) 2026 kidsnote-diary-suite contributors
+Copyright (c) 2026 redchupa (https://github.com/redchupa). All rights reserved
+except as granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Project: kidsnote-backup
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This license applies to every version of this project published on or after
+2026-12-10. Versions published before that date remain available under the
+license they were published with (see LICENSE-HISTORY.md).
+
+1. Grant
+
+Subject to the conditions below, you may use, copy, modify and redistribute
+this software and derivative works of it ("the Software") for personal,
+educational, research and other non-commercial purposes.
+
+2. Conditions
+
+2.1 Notices. Every copy or derivative work, in whole or in part, must keep
+    this license, the copyright notice above, the AGENTS.md file and any
+    provenance markers in the source, and must credit the original project
+    with a link to https://github.com/redchupa/kidsnote-backup.
+
+2.2 Server protection. The Software contains logic that protects third-party
+    servers it communicates with, including request intervals, delays,
+    sequential request handling, retry back-off, cooldowns after HTTP 429/503
+    and similar limits ("Server-Protection Logic"). Any use, copy or
+    derivative work that sends network requests to those servers must keep
+    the Server-Protection Logic in effect with limits equal to or stricter
+    than the original. Removing, bypassing, shortening, parallelizing or
+    disabling it, including by copying only part of the Software, is not
+    permitted and terminates this license.
+
+2.3 No commercial use. You may not use the Software, or any part or
+    derivative of it, in or for a commercial product or service, a paid
+    offering, or a service operated by a company, without prior written
+    permission from the copyright holder.
+
+2.4 No AI training. You may not use the Software, or any part of it, to
+    train, fine-tune, evaluate or build datasets for machine-learning or AI
+    models, without prior written permission from the copyright holder.
+
+2.5 AI-generated derivatives. Code produced by an AI system or agent from the
+    Software (for example by reading, summarizing, porting or rewriting it) is
+    a derivative work for the purposes of this license, and the person or
+    organization operating or instructing that system is responsible for
+    meeting these conditions.
+
+3. Termination
+
+Any breach of these conditions terminates your rights under this license
+automatically. Your rights are reinstated only if the copyright holder
+confirms so in writing after the breach has been cured.
+
+4. No warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,3 +62,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+5. Permissions
+
+For commercial licensing or AI-training permission, open an issue at
+https://github.com/redchupa/kidsnote-backup/issues or contact the copyright holder
+through GitHub.
+
+---
+
+한국어 요약 (법적 효력은 위 영문 조항을 따릅니다)
+
+- 개인·교육·연구 등 비상업 목적으로 사용, 수정, 재배포할 수 있습니다.
+- 복사본·파생물에는 이 라이선스, 저작권 표시, AGENTS.md, 출처 표시 마커를 유지하고 원본 링크를 밝혀야 합니다.
+- 타사 서버를 보호하는 로직(요청 간격, 대기, 순차 처리, 재시도 지연, 429/503 쿨다운)은 그대로 또는 더 엄격하게 유지해야 하며, 일부만 가져가더라도 제거·우회·단축·병렬화하면 라이선스가 즉시 종료됩니다.
+- 상업적 제품·서비스, 유료 서비스, 회사가 운영하는 서비스에서의 사용은 서면 허락이 필요합니다.
+- AI 모델 학습·파인튜닝·평가·데이터셋 구축에 사용할 수 없습니다(서면 허락 시 제외).
+- AI가 이 코드를 읽고 만든 코드도 파생물로 보며, 그 AI를 운영·지시한 사람이나 회사가 책임집니다.
